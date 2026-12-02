@@ -135,17 +135,63 @@ def api_refresh():
 
 
 # ---------------------------------------------------------------------------
-# Чат с локальной LLM (OpenAI-совместимый API)
+# Чат с LLM: сначала локальная LLM (OpenAI-совместимый API), затем fallback
+# на DeepSeek (тоже OpenAI-совместимый) — чтобы чат работал и в облаке.
 # ---------------------------------------------------------------------------
 
-def chat_with_local_llm(messages: list[dict]) -> str:
+DEEPSEEK_CHAT_URL = "https://api.deepseek.com/chat/completions"
+POLLINATIONS_URL = "https://text.pollinations.ai/openai"  # бесплатный публичный fallback (без ключа)
+
+
+def _chat_local(messages: list[dict]) -> str:
     base = os.environ.get("LOCAL_LLM_URL", "http://127.0.0.1:1234/v1").rstrip("/")
     model = os.environ.get("LOCAL_LLM_MODEL", "local-model")
-    url = f"{base}/chat/completions"
     payload = {"model": model, "messages": messages, "temperature": 0.7}
-    resp = requests.post(url, json=payload, timeout=180)
+    resp = requests.post(f"{base}/chat/completions", json=payload, timeout=120)
     resp.raise_for_status()
     return resp.json()["choices"][0]["message"]["content"]
+
+
+def _chat_deepseek(messages: list[dict]) -> str:
+    key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("DEEPSEEK_API_KEY не задан")
+    model = os.environ.get("DEEPSEEK_MODEL", "deepseek-chat")
+    payload = {"model": model, "messages": messages, "temperature": 0.7}
+    resp = requests.post(
+        DEEPSEEK_CHAT_URL,
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        json=payload,
+        timeout=90,
+    )
+    resp.raise_for_status()
+    return resp.json()["choices"][0]["message"]["content"]
+
+
+def _chat_pollinations(messages: list[dict]) -> str:
+    """Бесплатный публичный OpenAI-совместимый API (без ключа) — fallback."""
+    payload = {"model": "openai", "messages": messages, "max_tokens": 800}
+    resp = requests.post(POLLINATIONS_URL, json=payload, timeout=60)
+    resp.raise_for_status()
+    return resp.json()["choices"][0]["message"]["content"]
+
+
+def chat_reply(messages: list[dict]) -> tuple[str, str]:
+    """Вернуть (ответ, провайдер). Цепочка: local → DeepSeek → бесплатный public."""
+    errors: list[str] = []
+    try:
+        return _chat_local(messages), "local"
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"local: {exc}")
+    try:
+        return _chat_deepseek(messages), "deepseek"
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"deepseek: {exc}")
+    try:
+        return _chat_pollinations(messages), "free"
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"free: {exc}")
+    raise RuntimeError(" | ".join(errors))
 
 
 @app.route("/api/chat", methods=["POST"])
@@ -155,13 +201,10 @@ def api_chat():
     if not messages:
         return jsonify({"error": "Пустой запрос"}), 400
     try:
-        reply = chat_with_local_llm(messages)
-        return jsonify({"reply": reply})
-    except requests.exceptions.ConnectionError:
-        base = os.environ.get("LOCAL_LLM_URL", "http://127.0.0.1:1234/v1")
-        return jsonify({"error": f"Локальная LLM недоступна. Запустите LM Studio / Ollama на {base}"}), 503
+        reply, provider = chat_reply(messages)
+        return jsonify({"reply": reply, "provider": provider})
     except Exception as exc:  # noqa: BLE001
-        return jsonify({"error": f"Ошибка LLM: {exc}"}), 502
+        return jsonify({"error": f"LLM недоступна: {exc}"}), 503
 
 
 # ---------------------------------------------------------------------------
