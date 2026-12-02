@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: global-it-trend-radar
+    runtime: python
+    region: frankfurt          # можно: oregon, frankfurt, singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn server:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    healthCheckPath: /api/status
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false             # задаётся вручную в дашборде Render (секрет)
+      - key: DEEPSEEK_MODEL
+        value: deepseek-chat
+      - key: LOCAL_LLM_URL
+        value: http://127.0.0.1:1234/v1
+      - key: LOCAL_LLM_MODEL
+        value: local-model
