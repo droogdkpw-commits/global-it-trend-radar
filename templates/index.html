@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global IT Trend Radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0c12; --bg-2: #0e1119; --card: #131722; --card-2: #191e2c;
+    --border: #242b3b; --border-soft: #1c2230;
+    --text: #e6ebf4; --muted: #8b95a8; --dim: #5b6478;
+    --accent: #22d3ee; --accent-2: #34d399; --violet: #a78bfa; --pink: #f472b6; --amber: #fbbf24;
+    --danger: #f87171;
+  }
+  html[data-theme="light"] {
+    --bg: #f4f6fa; --bg-2: #eef1f7; --card: #ffffff; --card-2: #f7f9fc;
+    --border: #e2e7f0; --border-soft: #eef1f7;
+    --text: #151a24; --muted: #5b6478; --dim: #94a0b4;
+    --accent: #0891b2; --accent-2: #059669; --violet: #7c3aed; --pink: #db2777; --amber: #d97706;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: 'Inter', system-ui, sans-serif; color: var(--text);
+    background:
+      radial-gradient(1100px 520px at 85% -10%, rgba(34,211,238,.07), transparent 60%),
+      radial-gradient(800px 460px at -10% 8%, rgba(167,139,250,.07), transparent 55%),
+      var(--bg);
+    min-height: 100vh; transition: background .2s, color .2s;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 20px 18px 48px; }
+
+  header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-weight: 600; letter-spacing: .03em; font-size: 15px; }
+  .logo .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 14px var(--accent-2); animation: pulse 1.8s infinite; }
+  .logo small { display: block; color: var(--dim); font-weight: 400; font-size: 10px; letter-spacing: .16em; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
+  .right { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pill { font-size: 11px; color: var(--muted); border: 1px solid var(--border); padding: 5px 11px; border-radius: 999px; background: var(--bg-2); font-family: 'JetBrains Mono', monospace; }
+  .pill b { color: var(--text); }
+  .pill.ok { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 40%, transparent); }
+  .pill.warn { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 40%, transparent); }
+  .btn {
+    cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--text);
+    font-family: inherit; font-size: 12.5px; font-weight: 600; padding: 8px 13px; border-radius: 9px; transition: .15s;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: wait; }
+  .btn.icon { padding: 8px 10px; }
+
+  .grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; align-items: start; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+  .card.wide { grid-column: 1 / -1; }
+  .card h2 { margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .card h2::before { content: ''; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+
+  /* trends */
+  .trend { display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--border-soft); }
+  .trend:last-child { border-bottom: 0; }
+  .rank { flex: none; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; background: color-mix(in srgb, var(--accent) 13%, transparent); color: var(--accent); }
+  .trend:nth-child(1) .rank { background: color-mix(in srgb, var(--accent-2) 16%, transparent); color: var(--accent-2); }
+  .trend__body { flex: 1; min-width: 0; }
+  .trend__head { display: flex; align-items: flex-start; gap: 8px; }
+  .trend h3 { margin: 0; font-size: 14.5px; font-weight: 600; line-height: 1.35; flex: 1; }
+  .copy { flex: none; cursor: pointer; border: 1px solid var(--border); background: var(--card-2); color: var(--muted); border-radius: 7px; padding: 3px 7px; font-size: 12px; line-height: 1; }
+  .copy:hover { color: var(--accent); border-color: var(--accent); }
+  .summary { margin: 5px 0 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .reco { margin: 7px 0 0; font-size: 12.5px; color: var(--accent-2); line-height: 1.45; }
+  .reco b { font-weight: 600; }
+  .empty { color: var(--dim); font-size: 13.5px; padding: 14px 0; }
+
+  /* posts */
+  .post { display: flex; gap: 11px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--border-soft); }
+  .post:last-child { border-bottom: 0; }
+  .badge { flex: none; font-size: 9.5px; font-family: 'JetBrains Mono', monospace; font-weight: 600; letter-spacing: .07em; padding: 2px 7px; border-radius: 5px; text-transform: uppercase; }
+  .badge.hn { background: color-mix(in srgb, var(--amber) 15%, transparent); color: var(--amber); }
+  .badge.rd { background: color-mix(in srgb, var(--pink) 15%, transparent); color: var(--pink); }
+  .badge.gh { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent); }
+  .badge.dv { background: color-mix(in srgb, var(--violet) 15%, transparent); color: var(--violet); }
+  .badge.hb { background: color-mix(in srgb, var(--accent-2) 15%, transparent); color: var(--accent-2); }
+  .post a { color: var(--text); text-decoration: none; font-size: 13.5px; flex: 1; min-width: 0; }
+  .post a:hover { color: var(--accent); }
+  .post time { flex: none; color: var(--dim); font-size: 11.5px; font-family: 'JetBrains Mono', monospace; }
+
+  /* chat */
+  .chat { display: flex; flex-direction: column; height: 460px; }
+  .chat__msgs { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; padding: 2px 2px 10px; }
+  .msg { max-width: 85%; padding: 9px 12px; border-radius: 12px; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+  .msg.user { align-self: flex-end; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--text); border-bottom-right-radius: 4px; }
+  .msg.ai { align-self: flex-start; background: var(--card-2); border: 1px solid var(--border-soft); border-bottom-left-radius: 4px; }
+  .msg.err { align-self: flex-start; background: color-mix(in srgb, var(--danger) 12%, transparent); color: var(--danger); }
+  .chat__in { display: flex; gap: 8px; margin-top: 8px; }
+  .chat__in input { flex: 1; background: var(--card-2); border: 1px solid var(--border); border-radius: 9px; padding: 9px 12px; color: var(--text); font-family: inherit; font-size: 13px; outline: none; }
+  .chat__in input:focus { border-color: var(--accent); }
+
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><span class="dot"></span><div>GLOBAL IT TREND RADAR<small>AI · HACKERNEWS · GITHUB · DEV.TO · ХАБР</small></div></div>
+    <div class="right">
+      <span class="pill" id="pillPosts">постов: <b>—</b></span>
+      <button class="btn icon" id="btnTheme" title="Переключить тему">🌙</button>
+      <button class="btn" id="btnPdf" title="Скачать PDF-отчёт">Экспорт отчёта</button>
+      <button class="btn" id="btnRefresh">⟳ Обновить</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Топ-5 трендов от ИИ</h2>
+      <div id="trends"><div class="empty">Загрузка…</div></div>
+    </section>
+
+    <section class="card">
+      <h2>Chat with AI <span style="color:var(--dim);text-transform:none;letter-spacing:0">(локальная LLM)</span></h2>
+      <div class="chat">
+        <div class="chat__msgs" id="chatMsgs"></div>
+        <div class="chat__in">
+          <input id="chatInput" type="text" placeholder="Спроси про тренды…" autocomplete="off">
+          <button class="btn" id="chatSend">➤</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card wide">
+      <h2>Самые горячие посты</h2>
+      <div id="posts"><div class="empty">Загрузка…</div></div>
+    </section>
+  </div>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+
+function fmtTime(ts) { return new Date(ts * 1000).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' }); }
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
+
+const SRC = { hackernews: ['hn','HN'], reddit: ['rd','Reddit'], github: ['gh','GitHub'], devto: ['dv','Dev.to'], habr: ['hb','Хабр'] };
+
+/* ---------- тема ---------- */
+function applyTheme(t) {
+  document.documentElement.setAttribute('data-theme', t);
+  $('#btnTheme').textContent = t === 'dark' ? '🌙' : '☀️';
+  try { localStorage.setItem('tr-theme', t); } catch (e) {}
+}
+$('#btnTheme').addEventListener('click', () => {
+  const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  applyTheme(cur);
+});
+try { applyTheme(localStorage.getItem('tr-theme') || 'dark'); } catch (e) { applyTheme('dark'); }
+
+/* ---------- статус ---------- */
+async function loadStatus() {
+  try {
+    const s = await getJSON('/api/status');
+    $('#pillPosts').innerHTML = 'постов: <b>' + s.posts + '</b> · трендов: <b>' + s.trends + '</b>';
+  } catch (e) { console.warn(e); }
+}
+
+/* ---------- тренды ---------- */
+async function loadTrends() {
+  try {
+    const trends = await getJSON('/api/trends');
+    const el = $('#trends');
+    if (!trends.length) { el.innerHTML = '<div class="empty">Трендов пока нет. Нажмите «Обновить» (нужен ключ DeepSeek).</div>'; return; }
+    el.innerHTML = trends.map((t, i) => `
+      <div class="trend">
+        <div class="rank">${i + 1}</div>
+        <div class="trend__body">
+          <div class="trend__head">
+            <h3>${escapeHtml(t.title)}</h3>
+            <button class="copy" data-text="${escapeHtml(t.title + ' — ' + (t.summary||'') + ' — ' + (t.recommendation||''))}" title="Скопировать">⧉</button>
+          </div>
+          <p class="summary">${escapeHtml(t.summary || '')}</p>
+          ${t.recommendation ? `<p class="reco">💡 <b>Бизнесу:</b> ${escapeHtml(t.recommendation)}</p>` : ''}
+        </div>
+      </div>`).join('');
+    el.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => copyText(b.dataset.text, b)));
+  } catch (e) { console.warn(e); }
+}
+
+async function copyText(text, btn) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) {
+    const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    ta.remove();
+  }
+  const old = btn.textContent; btn.textContent = '✓'; setTimeout(() => btn.textContent = old, 1200);
+}
+
+/* ---------- посты ---------- */
+async function loadPosts() {
+  try {
+    const posts = await getJSON('/api/posts?limit=60');
+    const el = $('#posts');
+    if (!posts.length) { el.innerHTML = '<div class="empty">Постов пока нет.</div>'; return; }
+    el.innerHTML = posts.map(p => {
+      const [cls, label] = SRC[p.source] || ['hn', p.source];
+      return `<div class="post"><span class="badge ${cls}">${label}</span><a href="${escapeHtml(p.url || '#')}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a><time>${fmtTime(p.timestamp)}</time></div>`;
+    }).join('');
+  } catch (e) { console.warn(e); }
+}
+
+/* ---------- PDF ---------- */
+async function exportPdf() {
+  const btn = $('#btnPdf'); btn.disabled = true; btn.textContent = '⏳ …';
+  try {
+    const r = await fetch('/api/export-pdf');
+    if (!r.ok) throw new Error('PDF ' + r.status);
+    const blob = await r.blob();
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = 'trend_report.pdf'; a.click();
+    URL.revokeObjectURL(url);
+  } catch (e) { console.warn(e); alert('Не удалось сформировать PDF: ' + e.message); }
+  btn.disabled = false; btn.textContent = 'Экспорт отчёта';
+}
+$('#btnPdf').addEventListener('click', exportPdf);
+
+/* ---------- чат ---------- */
+const chatHistory = [{ role: 'system', content: 'Ты — аналитик IT-трендов. Отвечай кратко и по делу, на русском языке.' }];
+function addMsg(role, text) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + role;
+  d.textContent = text;
+  $('#chatMsgs').appendChild(d);
+  $('#chatMsgs').scrollTop = $('#chatMsgs').scrollHeight;
+}
+async function sendChat() {
+  const input = $('#chatInput');
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = '';
+  addMsg('user', text);
+  chatHistory.push({ role: 'user', content: text });
+  const sendBtn = $('#chatSend'); sendBtn.disabled = true;
+  try {
+    const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: chatHistory }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || ('HTTP ' + r.status));
+    addMsg('ai', data.reply);
+    chatHistory.push({ role: 'assistant', content: data.reply });
+  } catch (e) {
+    addMsg('err', '⚠ ' + (e.message || 'Ошибка'));
+  }
+  sendBtn.disabled = false;
+  input.focus();
+}
+$('#chatSend').addEventListener('click', sendChat);
+$('#chatInput').addEventListener('keydown', e => { if (e.key === 'Enter') sendChat(); });
+addMsg('ai', 'Привет! Я локальная LLM-ассистентка по IT-трендам. Спросите, о чём сейчас говорят в индустрии.');
+
+/* ---------- refresh ---------- */
+async function refresh() {
+  const btn = $('#btnRefresh'); btn.disabled = true; btn.textContent = '⟳ …';
+  try { await fetch('/api/refresh', { method: 'POST' }); } catch (e) { console.warn(e); }
+  await Promise.all([loadStatus(), loadTrends(), loadPosts()]);
+  btn.disabled = false; btn.textContent = '⟳ Обновить';
+}
+$('#btnRefresh').addEventListener('click', refresh);
+
+loadStatus(); loadTrends(); loadPosts();
+</script>
+</body>
+</html>
