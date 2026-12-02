@@ -1,0 +1,15 @@
+# Секреты — НЕ коммитить
+.env
+
+# Локальная база и кэши
+trends.db
+__pycache__/
+*.pyc
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
