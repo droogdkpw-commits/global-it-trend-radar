@@ -1,0 +1,1104 @@
+{
+ "generated_at": "2026-12-03T13:07:07.683387+00:00",
+ "generated_ts": 1796303227.683387,
+ "trends": [
+  {
+   "rank": 1,
+   "title": "Автономные AI-агенты",
+   "summary": "Заголовки демонстрируют взрывной рост проектов агентных систем: от AutoGPT и hermes-agent до opencode и openclaw, способных выполнять задачи самостоятельно. Агенты становятся универсальным интерфейсом к софту и данным.",
+   "recommendation": "Начните с пилотных агентов для рутинных процессов (поддержка, ревью кода, обработка документов) на базе open-source фреймворков, внедряя строгий контроль доступа и логирование действий.",
+   "created_at": 1796240664.519697
+  },
+  {
+   "rank": 2,
+   "title": "Локальные и открытые LLM",
+   "summary": "Ollama, Gemma 4, Amazon Ergo и gguf-radar показывают тренд на запуск мощных моделей локально, включая на слабом железе (8 ГБ GPU), с фокусом на безопасность и приватность.",
+   "recommendation": "Оцените локальный инференс для чувствительных данных, чтобы снизить зависимость от облачных API и затраты, начиная с внутренних ассистентов на Ollama.",
+   "created_at": 1796240664.519697
+  },
+  {
+   "rank": 3,
+   "title": "AI-инфраструктура для агентов и автоматизации",
+   "summary": "n8n, firecrawl и Truss формируют слой инфраструктуры: workflow-автоматизация с нативным AI, knowledge-инфраструктура для агентов и языки, оптимизированные под код, написанный агентами.",
+   "recommendation": "Интегрируйте firecrawl и n8n как основу для RAG-пайплайнов и автоматизации, чтобы быстро связать агентов с корпоративными данными и процессами.",
+   "created_at": 1796240664.519697
+  },
+  {
+   "rank": 4,
+   "title": "Кибербезопасность и пост-квантовая криптография",
+   "summary": "NSA призывает к переходу на пост-квантовую криптографию, а проекты вроде gguf-radar и инструментов безопасности агентов отражают рост угроз от AI-моделей и агентов.",
+   "recommendation": "Запустите инвентаризацию криптографических активов и дорожную карту миграции на PQC, а также внедрите сканирование моделей и агентов на предмет вредоносных шаблонов.",
+   "created_at": 1796240664.519697
+  },
+  {
+   "rank": 5,
+   "title": "Открытая экосистема разработки и образования",
+   "summary": "freeCodeCamp, developer-roadmap, free-programming-books и рост NPM до 1 трлн загрузок подчёркивают силу открытых инструментов и спроса на непрерывное обучение разработчиков.",
+   "recommendation": "Инвестируйте в внутренние обучающие платформы и open-source вклад, чтобы привлекать таланты и ускорять адаптацию к новым AI-инструментам разработки.",
+   "created_at": 1796240664.519697
+  }
+ ],
+ "posts": [
+  {
+   "id": 167,
+   "source": "github",
+   "title": "tensorflow/tensorflow — An Open Source Machine Learning Framework for Everyone",
+   "url": "https://github.com/tensorflow/tensorflow",
+   "timestamp": 1796239706.0
+  },
+  {
+   "id": 147,
+   "source": "github",
+   "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
+   "url": "https://github.com/morluto/rea",
+   "timestamp": 1796239668.0
+  },
+  {
+   "id": 164,
+   "source": "github",
+   "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
+   "url": "https://github.com/n8n-io/n8n",
+   "timestamp": 1796239664.0
+  },
+  {
+   "id": 150,
+   "source": "github",
+   "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+   "url": "https://github.com/openclaw/openclaw",
+   "timestamp": 1796239649.0
+  },
+  {
+   "id": 122,
+   "source": "github",
+   "title": "lobomfz/VIctory-xmem",
+   "url": "https://github.com/lobomfz/VIctory-xmem",
+   "timestamp": 1796239608.0
+  },
+  {
+   "id": 159,
+   "source": "github",
+   "title": "NousResearch/hermes-agent — The agent that grows with you",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "timestamp": 1796239533.0
+  },
+  {
+   "id": 170,
+   "source": "github",
+   "title": "microsoft/vscode — Visual Studio Code",
+   "url": "https://github.com/microsoft/vscode",
+   "timestamp": 1796239488.0
+  },
+  {
+   "id": 382,
+   "source": "hackernews",
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "timestamp": 1796239481.0
+  },
+  {
+   "id": 162,
+   "source": "github",
+   "title": "anomalyco/opencode — The open source coding agent.",
+   "url": "https://github.com/anomalyco/opencode",
+   "timestamp": 1796239445.0
+  },
+  {
+   "id": 161,
+   "source": "github",
+   "title": "react/react — The library for web and native user interfaces.",
+   "url": "https://github.com/react/react",
+   "timestamp": 1796238821.0
+  },
+  {
+   "id": 41,
+   "source": "devto",
+   "title": "2027 is almost here: which AI developments are you most excited (or worried) about?",
+   "url": "https://dev.to/amananandrai/2027-is-almost-here-which-ai-developments-are-you-most-excited-or-worried-about-2303",
+   "timestamp": 1796238478.0
+  },
+  {
+   "id": 120,
+   "source": "github",
+   "title": "Nwflower/Reims-Go — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "timestamp": 1796238463.0
+  },
+  {
+   "id": 116,
+   "source": "github",
+   "title": "QuixiAI/nvdriver",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "timestamp": 1796238386.0
+  },
+  {
+   "id": 1,
+   "source": "hackernews",
+   "title": "Truss: A programming language optimized for agent-written software",
+   "url": "https://github.com/finiteloop/truss",
+   "timestamp": 1796237495.0
+  },
+  {
+   "id": 175,
+   "source": "github",
+   "title": "Significant-Gravitas/AutoGPT — AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission i",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT",
+   "timestamp": 1796237261.0
+  },
+  {
+   "id": 2,
+   "source": "hackernews",
+   "title": "NPM crossed 1T monthly downloads in September",
+   "url": "https://jonchurch.com/npm-global-trend/",
+   "timestamp": 1796237129.0
+  },
+  {
+   "id": 3,
+   "source": "hackernews",
+   "title": "Zig gets improved float parser/formatter",
+   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "timestamp": 1796236941.0
+  },
+  {
+   "id": 4,
+   "source": "hackernews",
+   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "url": "https://8e9f.github.io/amber_eye/",
+   "timestamp": 1796236715.0
+  },
+  {
+   "id": 387,
+   "source": "hackernews",
+   "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
+   "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+   "timestamp": 1796236501.0
+  },
+  {
+   "id": 151,
+   "source": "github",
+   "title": "nilbuild/developer-roadmap — Interactive roadmaps, guides and other educational content to help developers grow in thei",
+   "url": "https://github.com/nilbuild/developer-roadmap",
+   "timestamp": 1796236393.0
+  },
+  {
+   "id": 174,
+   "source": "github",
+   "title": "ollama/ollama — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and ot",
+   "url": "https://github.com/ollama/ollama",
+   "timestamp": 1796236232.0
+  },
+  {
+   "id": 173,
+   "source": "github",
+   "title": "ohmyzsh/ohmyzsh — 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2",
+   "url": "https://github.com/ohmyzsh/ohmyzsh",
+   "timestamp": 1796236208.0
+  },
+  {
+   "id": 5,
+   "source": "hackernews",
+   "title": "OverTheWire War Games",
+   "url": "https://overthewire.org/wargames/",
+   "timestamp": 1796235828.0
+  },
+  {
+   "id": 6,
+   "source": "hackernews",
+   "title": "AI Adoption Is an Org Design Problem",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "timestamp": 1796235752.0
+  },
+  {
+   "id": 119,
+   "source": "github",
+   "title": "sol1560/Captae — Local media downloader and library for macOS, Windows and Linux, with a browser extension ",
+   "url": "https://github.com/sol1560/Captae",
+   "timestamp": 1796235750.0
+  },
+  {
+   "id": 7,
+   "source": "hackernews",
+   "title": "Kagi Us-East4 Outage",
+   "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+   "timestamp": 1796235432.0
+  },
+  {
+   "id": 8,
+   "source": "hackernews",
+   "title": "Meta Announces IRL App",
+   "url": "https://irl.meta.com/",
+   "timestamp": 1796234828.0
+  },
+  {
+   "id": 160,
+   "source": "github",
+   "title": "torvalds/linux — Linux kernel source tree",
+   "url": "https://github.com/torvalds/linux",
+   "timestamp": 1796234619.0
+  },
+  {
+   "id": 9,
+   "source": "hackernews",
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "timestamp": 1796234441.0
+  },
+  {
+   "id": 10,
+   "source": "hackernews",
+   "title": "Subminute CI",
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "timestamp": 1796234046.0
+  },
+  {
+   "id": 29,
+   "source": "devto",
+   "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+   "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+   "timestamp": 1796233813.0
+  },
+  {
+   "id": 11,
+   "source": "hackernews",
+   "title": "How I Made a RISC-V CPU in Minecraft",
+   "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+   "timestamp": 1796233776.0
+  },
+  {
+   "id": 48,
+   "source": "devto",
+   "title": "Binary and Bytes Explained: Flip the Bits Yourself and See Why Your 1 TB Disk Shows 931 GB",
+   "url": "https://dev.to/devopsdaily/binary-and-bytes-explained-flip-the-bits-yourself-and-see-why-your-1-tb-disk-shows-931-gb-3log",
+   "timestamp": 1796233659.0
+  },
+  {
+   "id": 12,
+   "source": "hackernews",
+   "title": "Fortnite is now available on Linux through Proton",
+   "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+   "timestamp": 1796233345.0
+  },
+  {
+   "id": 39,
+   "source": "devto",
+   "title": "What Can Start with a Seat in the Back Row? My Journey to DevFest Medan 2026",
+   "url": "https://dev.to/gdg/from-sitting-in-the-back-row-to-being-part-of-devfest-medan-2026-247b",
+   "timestamp": 1796233336.0
+  },
+  {
+   "id": 13,
+   "source": "hackernews",
+   "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+   "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+   "timestamp": 1796232275.0
+  },
+  {
+   "id": 14,
+   "source": "hackernews",
+   "title": "Apple honors Warren Buffett on their homepage",
+   "url": "https://www.apple.com/?date=20261202",
+   "timestamp": 1796232077.0
+  },
+  {
+   "id": 15,
+   "source": "hackernews",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "timestamp": 1796231581.0
+  },
+  {
+   "id": 149,
+   "source": "github",
+   "title": "EbookFoundation/free-programming-books — :books: Freely available programming books",
+   "url": "https://github.com/EbookFoundation/free-programming-books",
+   "timestamp": 1796231003.0
+  },
+  {
+   "id": 148,
+   "source": "github",
+   "title": "freeCodeCamp/freeCodeCamp — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and compu",
+   "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+   "timestamp": 1796230319.0
+  },
+  {
+   "id": 16,
+   "source": "hackernews",
+   "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "timestamp": 1796230046.0
+  },
+  {
+   "id": 17,
+   "source": "hackernews",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "timestamp": 1796228423.0
+  },
+  {
+   "id": 18,
+   "source": "hackernews",
+   "title": "AI 'prepping' for the medium term",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "timestamp": 1796227473.0
+  },
+  {
+   "id": 117,
+   "source": "github",
+   "title": "gary23w/f-ck_data_brokers — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "timestamp": 1796227225.0
+  },
+  {
+   "id": 49,
+   "source": "devto",
+   "title": "What Managing Humans Taught Me About Managing Agents",
+   "url": "https://dev.to/debashish_ghosal/what-managing-humans-taught-me-about-managing-agents-33m3",
+   "timestamp": 1796227200.0
+  },
+  {
+   "id": 137,
+   "source": "github",
+   "title": "Robbyant/lingbot-map-v2 — LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+   "url": "https://github.com/Robbyant/lingbot-map-v2",
+   "timestamp": 1796226841.0
+  },
+  {
+   "id": 19,
+   "source": "hackernews",
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "timestamp": 1796226747.0
+  },
+  {
+   "id": 20,
+   "source": "hackernews",
+   "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "timestamp": 1796226679.0
+  },
+  {
+   "id": 21,
+   "source": "hackernews",
+   "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "timestamp": 1796226111.0
+  },
+  {
+   "id": 163,
+   "source": "github",
+   "title": "firecrawl/firecrawl — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "timestamp": 1796226066.0
+  },
+  {
+   "id": 33,
+   "source": "devto",
+   "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+   "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+   "timestamp": 1796225797.0
+  },
+  {
+   "id": 165,
+   "source": "github",
+   "title": "yt-dlp/yt-dlp — A feature-rich command-line audio/video downloader",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "timestamp": 1796225640.0
+  },
+  {
+   "id": 291,
+   "source": "github",
+   "title": "mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "timestamp": 1796225362.0
+  },
+  {
+   "id": 22,
+   "source": "hackernews",
+   "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+   "url": "https://pryzmera.com/",
+   "timestamp": 1796225235.0
+  },
+  {
+   "id": 139,
+   "source": "github",
+   "title": "Root0ne/gguf-radar — Checks LLM model files for hidden malware and poisoned chat templates without running them",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "timestamp": 1796224997.0
+  },
+  {
+   "id": 42,
+   "source": "devto",
+   "title": "Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake",
+   "url": "https://dev.to/shubhradev/reliable-background-jobs-in-nodejs-with-bullmq-paid-twice-still-no-cake-18il",
+   "timestamp": 1796224240.0
+  },
+  {
+   "id": 44,
+   "source": "devto",
+   "title": "How to Crash tsc",
+   "url": "https://dev.to/necoz/how-to-crash-tsc-28j0",
+   "timestamp": 1796224062.0
+  },
+  {
+   "id": 53,
+   "source": "devto",
+   "title": "Amazon Ergo: open-weights model, benchmarks, price and license",
+   "url": "https://dev.to/axrisi/amazon-ergo-open-weights-model-benchmarks-price-and-license-dj4",
+   "timestamp": 1796223600.0
+  },
+  {
+   "id": 35,
+   "source": "devto",
+   "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+   "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
+   "timestamp": 1796223060.0
+  },
+  {
+   "id": 57,
+   "source": "devto",
+   "title": "3 months building an open-source AI agent security tool: 1,200+ downloads and what I learned",
+   "url": "https://dev.to/tinniaru3005/3-months-building-an-open-source-ai-agent-security-tool-1200-downloads-and-what-i-learned-4odg",
+   "timestamp": 1796223040.0
+  },
+  {
+   "id": 23,
+   "source": "hackernews",
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "timestamp": 1796222885.0
+  },
+  {
+   "id": 134,
+   "source": "github",
+   "title": "HSgod/ps5-fpsunlocker-gta6 — Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than e",
+   "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+   "timestamp": 1796221834.0
+  },
+  {
+   "id": 50,
+   "source": "devto",
+   "title": "It's not the amount of languages and tools in your CV...",
+   "url": "https://dev.to/canro91/its-not-the-amount-of-languages-and-tools-in-your-cv-cbp",
+   "timestamp": 1796221413.0
+  },
+  {
+   "id": 123,
+   "source": "github",
+   "title": "DoubleGhosty/cool_fox — cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan ",
+   "url": "https://github.com/DoubleGhosty/cool_fox",
+   "timestamp": 1796221056.0
+  },
+  {
+   "id": 56,
+   "source": "devto",
+   "title": "I returned to DEV.to after six years: When engagement becomes the product",
+   "url": "https://dev.to/flrnd/i-returned-to-devto-after-six-years-when-engagement-becomes-the-product-40d3",
+   "timestamp": 1796218980.0
+  },
+  {
+   "id": 24,
+   "source": "hackernews",
+   "title": "Friends don't let friends build search on object stores",
+   "url": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+   "timestamp": 1796218902.0
+  },
+  {
+   "id": 140,
+   "source": "github",
+   "title": "Fanch-hui/agy-lab — 将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple S",
+   "url": "https://github.com/Fanch-hui/agy-lab",
+   "timestamp": 1796218202.0
+  },
+  {
+   "id": 37,
+   "source": "devto",
+   "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+   "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+   "timestamp": 1796217161.0
+  },
+  {
+   "id": 25,
+   "source": "hackernews",
+   "title": "Don't Trust People Who Talk Like This",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "timestamp": 1796215043.0
+  },
+  {
+   "id": 43,
+   "source": "devto",
+   "title": "Building a Pantry Tracker, Part 3: Planning the Go Backend",
+   "url": "https://dev.to/hi_iam_chris/building-a-pantry-tracker-part-3-planning-the-go-backend-277e",
+   "timestamp": 1796214900.0
+  },
+  {
+   "id": 51,
+   "source": "devto",
+   "title": "Trying Inkling 2 Mini and Bonsai 2 27B on my laptop",
+   "url": "https://dev.to/danilop/trying-inkling-2-mini-and-bonsai-2-27b-on-my-laptop-52ke",
+   "timestamp": 1796214370.0
+  },
+  {
+   "id": 26,
+   "source": "hackernews",
+   "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+   "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+   "timestamp": 1796212858.0
+  },
+  {
+   "id": 52,
+   "source": "devto",
+   "title": "Flowcharts, Node Editors and Kanban Boards Are Now Standard Components",
+   "url": "https://dev.to/codenameone/flowcharts-node-editors-and-kanban-boards-are-now-standard-components-46g5",
+   "timestamp": 1796212015.0
+  },
+  {
+   "id": 169,
+   "source": "github",
+   "title": "avelino/awesome-go — A curated list of awesome Go frameworks, libraries and software",
+   "url": "https://github.com/avelino/awesome-go",
+   "timestamp": 1796210241.0
+  },
+  {
+   "id": 47,
+   "source": "devto",
+   "title": "Does FastAPI's own code still pass the type checker it adopted?",
+   "url": "https://dev.to/alexgeorgiev17/does-fastapis-own-code-still-pass-the-type-checker-it-adopted-33o7",
+   "timestamp": 1796209200.0
+  },
+  {
+   "id": 118,
+   "source": "github",
+   "title": "readmet3xt-lab/foxhound — A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D",
+   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "timestamp": 1796207143.0
+  },
+  {
+   "id": 36,
+   "source": "devto",
+   "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
+   "url": "https://dev.to/eleftheriabatsou/how-a-small-team-ships-four-products-our-ai-assisted-workflow-start-to-finish-5gmf",
+   "timestamp": 1796206823.0
+  },
+  {
+   "id": 38,
+   "source": "devto",
+   "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke",
+   "url": "https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an",
+   "timestamp": 1796205791.0
+  },
+  {
+   "id": 32,
+   "source": "devto",
+   "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
+   "url": "https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa",
+   "timestamp": 1796204066.0
+  },
+  {
+   "id": 27,
+   "source": "hackernews",
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "timestamp": 1796200883.0
+  },
+  {
+   "id": 58,
+   "source": "devto",
+   "title": "From Kubernetes to OpenJDK: Investigating a timing issue on Windows",
+   "url": "https://dev.to/flrnd/from-kubernetes-to-openjdk-investigating-a-timing-issue-on-windows-1b4p",
+   "timestamp": 1796200038.0
+  },
+  {
+   "id": 168,
+   "source": "github",
+   "title": "microsoft/markitdown — Python tool for converting files and office documents to Markdown.",
+   "url": "https://github.com/microsoft/markitdown",
+   "timestamp": 1796198683.0
+  },
+  {
+   "id": 45,
+   "source": "devto",
+   "title": "What SQLite does when two processes write at once",
+   "url": "https://dev.to/remdore/what-sqlite-does-when-two-processes-write-at-once-59m0",
+   "timestamp": 1796197230.0
+  },
+  {
+   "id": 130,
+   "source": "github",
+   "title": "paipiange/uncensored-nsfw-ai-zh — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+   "timestamp": 1796192032.0
+  },
+  {
+   "id": 54,
+   "source": "devto",
+   "title": "My AI agents paid each other 6,120 times. Only 7 transactions hit the chain.",
+   "url": "https://dev.to/codeswithroh/my-ai-agents-paid-each-other-6120-times-only-7-transactions-hit-the-chain-5cl6",
+   "timestamp": 1796191262.0
+  },
+  {
+   "id": 138,
+   "source": "github",
+   "title": "AttilaHuff/roblox-executor-x64 — Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblo",
+   "url": "https://github.com/AttilaHuff/roblox-executor-x64",
+   "timestamp": 1796189517.0
+  },
+  {
+   "id": 143,
+   "source": "github",
+   "title": "douglas3554/uniswap-v4-mev-bot — Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
+   "url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+   "timestamp": 1796189508.0
+  },
+  {
+   "id": 126,
+   "source": "github",
+   "title": "ZiZc3/VI-Patch — VI patches for PS5",
+   "url": "https://github.com/ZiZc3/VI-Patch",
+   "timestamp": 1796185219.0
+  },
+  {
+   "id": 28,
+   "source": "hackernews",
+   "title": "TinyGo 0.45.0",
+   "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "timestamp": 1796183399.0
+  },
+  {
+   "id": 31,
+   "source": "devto",
+   "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
+   "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj",
+   "timestamp": 1796181750.0
+  },
+  {
+   "id": 46,
+   "source": "devto",
+   "title": "Hello DEV! Can We Start With Coffee? ☕",
+   "url": "https://dev.to/thethirdcup/hello-dev-can-we-start-with-coffee-1ela",
+   "timestamp": 1796181071.0
+  },
+  {
+   "id": 132,
+   "source": "github",
+   "title": "antfu/img-auto-parallax — An <img> drop-in WebComponent that brings any photo to life with depth and parallax effect",
+   "url": "https://github.com/antfu/img-auto-parallax",
+   "timestamp": 1796180792.0
+  },
+  {
+   "id": 129,
+   "source": "github",
+   "title": "dazacode/vilauncher — VILauncher: install, update and play community game projects. You bring your own game buil",
+   "url": "https://github.com/dazacode/vilauncher",
+   "timestamp": 1796177479.0
+  },
+  {
+   "id": 55,
+   "source": "devto",
+   "title": "CSS mask-image Explained: Fade Edges Without Gradient Divs",
+   "url": "https://dev.to/parsajiravand/css-mask-image-explained-fade-edges-without-gradient-divs-4d79",
+   "timestamp": 1796175944.0
+  },
+  {
+   "id": 128,
+   "source": "github",
+   "title": "EchoStretch/kstuff-ng",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "timestamp": 1796171472.0
+  },
+  {
+   "id": 166,
+   "source": "github",
+   "title": "anthropics/skills — Public repository for Agent Skills",
+   "url": "https://github.com/anthropics/skills",
+   "timestamp": 1796166689.0
+  },
+  {
+   "id": 88,
+   "source": "habr",
+   "title": "Анонимный Дед Мороз на Хабре",
+   "url": "https://habr.com/ru/companies/habr/articles/1114736/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114736",
+   "timestamp": 1796166632.0
+  },
+  {
+   "id": 156,
+   "source": "github",
+   "title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, an",
+   "url": "https://github.com/affaan-m/ECC",
+   "timestamp": 1796164392.0
+  },
+  {
+   "id": 34,
+   "source": "devto",
+   "title": "Approved, but Locked Outside My Own House 🐝🔑",
+   "url": "https://dev.to/necoz/approved-but-locked-outside-my-own-house-5b2m",
+   "timestamp": 1796164365.0
+  },
+  {
+   "id": 127,
+   "source": "github",
+   "title": "eikkapine/jaxe — jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+   "url": "https://github.com/eikkapine/jaxe",
+   "timestamp": 1796164230.0
+  },
+  {
+   "id": 30,
+   "source": "devto",
+   "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
+   "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f",
+   "timestamp": 1796162513.0
+  },
+  {
+   "id": 40,
+   "source": "devto",
+   "title": "🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖",
+   "url": "https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3",
+   "timestamp": 1796160565.0
+  },
+  {
+   "id": 121,
+   "source": "github",
+   "title": "beautifulrem/tdl-next — A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-lin",
+   "url": "https://github.com/beautifulrem/tdl-next",
+   "timestamp": 1796144253.0
+  },
+  {
+   "id": 124,
+   "source": "github",
+   "title": "Wangdev0/ebti — Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+   "url": "https://github.com/Wangdev0/ebti",
+   "timestamp": 1796122149.0
+  },
+  {
+   "id": 131,
+   "source": "github",
+   "title": "wespreadjam/openaeo",
+   "url": "https://github.com/wespreadjam/openaeo",
+   "timestamp": 1796113103.0
+  },
+  {
+   "id": 61,
+   "source": "habr",
+   "title": "Гидравлический абсурд в панельных многоэтажках: почему 9 из 10 радиаторов в России меняют вопреки физике и инструкциям",
+   "url": "https://habr.com/ru/articles/1114164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114164",
+   "timestamp": 1796106654.0
+  },
+  {
+   "id": 133,
+   "source": "github",
+   "title": "sherwinvishesh/clara — Project management for software teams that work with coding agents. The board is Markdown ",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "timestamp": 1796098813.0
+  },
+  {
+   "id": 154,
+   "source": "github",
+   "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agents directory.",
+   "url": "https://github.com/mattpocock/skills",
+   "timestamp": 1796078544.0
+  },
+  {
+   "id": 68,
+   "source": "habr",
+   "title": "Как немножко обмануть физику",
+   "url": "https://habr.com/ru/articles/1113386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113386",
+   "timestamp": 1796076944.0
+  },
+  {
+   "id": 135,
+   "source": "github",
+   "title": "stonemillkeystone33/nsp-box-emulator-x64 — NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emu",
+   "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+   "timestamp": 1796070694.0
+  },
+  {
+   "id": 125,
+   "source": "github",
+   "title": "gokayfem/glsl-studies — 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fu",
+   "url": "https://github.com/gokayfem/glsl-studies",
+   "timestamp": 1796044434.0
+  },
+  {
+   "id": 136,
+   "source": "github",
+   "title": "oatraven/pro-tools-audio-x64 — Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+   "url": "https://github.com/oatraven/pro-tools-audio-x64",
+   "timestamp": 1796022770.0
+  },
+  {
+   "id": 142,
+   "source": "github",
+   "title": "tantivyassembly/american-truck-simulator-companion-x64 — American Truck Simulator Companion, American Truck Simulator Companion Windows, American T",
+   "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+   "timestamp": 1796022405.0
+  },
+  {
+   "id": 69,
+   "source": "habr",
+   "title": "Простые опыты с «цешкой»",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1112674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112674",
+   "timestamp": 1796022073.0
+  },
+  {
+   "id": 157,
+   "source": "github",
+   "title": "practical-tutorials/project-based-learning — Curated list of project-based tutorials",
+   "url": "https://github.com/practical-tutorials/project-based-learning",
+   "timestamp": 1796020954.0
+  },
+  {
+   "id": 145,
+   "source": "github",
+   "title": "ReTerryDavis/ReVIctory",
+   "url": "https://github.com/ReTerryDavis/ReVIctory",
+   "timestamp": 1796017929.0
+  },
+  {
+   "id": 141,
+   "source": "github",
+   "title": "egretprairie62787/solana-bot-cli — Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+   "url": "https://github.com/egretprairie62787/solana-bot-cli",
+   "timestamp": 1796012869.0
+  },
+  {
+   "id": 146,
+   "source": "github",
+   "title": "public-apis/public-apis — A collective list of free APIs",
+   "url": "https://github.com/public-apis/public-apis",
+   "timestamp": 1796010591.0
+  },
+  {
+   "id": 84,
+   "source": "habr",
+   "title": "Проект выходного дня: ультимативно эффективный PNG‑компрессор",
+   "url": "https://habr.com/ru/articles/1113796/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113796",
+   "timestamp": 1795985221.0
+  },
+  {
+   "id": 80,
+   "source": "habr",
+   "title": "Круглый человейник",
+   "url": "https://habr.com/ru/articles/1113668/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113668",
+   "timestamp": 1795958403.0
+  },
+  {
+   "id": 62,
+   "source": "habr",
+   "title": "Ротор на службе в милиции: «секретный» двигатель «Жигулей»",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1110690/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110690",
+   "timestamp": 1795957262.0
+  },
+  {
+   "id": 67,
+   "source": "habr",
+   "title": "Я навайбкодил себе Photoshop. Проще и дружелюбнее, но с поддержкой PSD, слоев, привычных инструментов и немножко ИИ",
+   "url": "https://habr.com/ru/articles/1113726/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113726",
+   "timestamp": 1795954320.0
+  },
+  {
+   "id": 76,
+   "source": "habr",
+   "title": "«Ты (не) герой»: как видеоигры ломают психику игрока через величайшие сюжетные твисты",
+   "url": "https://habr.com/ru/companies/timeweb/articles/1113418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113418",
+   "timestamp": 1795946749.0
+  },
+  {
+   "id": 73,
+   "source": "habr",
+   "title": "[Перевод] Порта нет, а жильцы на нём есть",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1113044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113044",
+   "timestamp": 1795942904.0
+  },
+  {
+   "id": 72,
+   "source": "habr",
+   "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
+   "url": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113662",
+   "timestamp": 1795923737.0
+  },
+  {
+   "id": 171,
+   "source": "github",
+   "title": "ultraworkers/claw-code — An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and",
+   "url": "https://github.com/ultraworkers/claw-code",
+   "timestamp": 1795921991.0
+  },
+  {
+   "id": 74,
+   "source": "habr",
+   "title": "Quick Commander 4.00: как я выполнил обещание двадцатилетней давности",
+   "url": "https://habr.com/ru/articles/1113656/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113656",
+   "timestamp": 1795913230.0
+  },
+  {
+   "id": 153,
+   "source": "github",
+   "title": "vinta/awesome-python — The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+   "url": "https://github.com/vinta/awesome-python",
+   "timestamp": 1795907066.0
+  },
+  {
+   "id": 152,
+   "source": "github",
+   "title": "awesome-selfhosted/awesome-selfhosted — A list of Free Software network services and web applications which can be hosted on your ",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "timestamp": 1795877737.0
+  },
+  {
+   "id": 87,
+   "source": "habr",
+   "title": "Пересел с Claude Code на Antigravity, мои впечатления через неделю использования",
+   "url": "https://habr.com/ru/articles/1113558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113558",
+   "timestamp": 1795874166.0
+  },
+  {
+   "id": 158,
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "timestamp": 1795869369.0
+  },
+  {
+   "id": 65,
+   "source": "habr",
+   "title": "Чиним атомные часы",
+   "url": "https://habr.com/ru/articles/1109974/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109974",
+   "timestamp": 1795851338.0
+  },
+  {
+   "id": 60,
+   "source": "habr",
+   "title": "Любите «Черное зеркало»? Выключайте, сейчас вам станет по‑настоящему страшно",
+   "url": "https://habr.com/ru/articles/1113448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113448",
+   "timestamp": 1795850643.0
+  },
+  {
+   "id": 155,
+   "source": "github",
+   "title": "obra/superpowers — An agentic skills framework & software development methodology that works.",
+   "url": "https://github.com/obra/superpowers",
+   "timestamp": 1795842836.0
+  },
+  {
+   "id": 64,
+   "source": "habr",
+   "title": "По ком звонит Гигачат?",
+   "url": "https://habr.com/ru/articles/1113400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113400",
+   "timestamp": 1795804883.0
+  },
+  {
+   "id": 81,
+   "source": "habr",
+   "title": "Подземные дата‑центры: как устроены ЦОДы в бункерах и шахтах",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1112764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112764",
+   "timestamp": 1795784510.0
+  },
+  {
+   "id": 172,
+   "source": "github",
+   "title": "521xueweihan/HelloGitHub — :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on Gi",
+   "url": "https://github.com/521xueweihan/HelloGitHub",
+   "timestamp": 1795783849.0
+  },
+  {
+   "id": 70,
+   "source": "habr",
+   "title": "Почему шины самолета накачивают азотом (и нет, дело не в расширении)",
+   "url": "https://habr.com/ru/companies/selectel/articles/1112020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112020",
+   "timestamp": 1795780843.0
+  },
+  {
+   "id": 59,
+   "source": "habr",
+   "title": "Копроэкономика-2026: говно как услуга (GOVNaaS)",
+   "url": "https://habr.com/ru/articles/1113118/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113118",
+   "timestamp": 1795778472.0
+  },
+  {
+   "id": 71,
+   "source": "habr",
+   "title": "Дело об оживлении форвакуумного насоса",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1110830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110830",
+   "timestamp": 1795762878.0
+  },
+  {
+   "id": 75,
+   "source": "habr",
+   "title": "C++26 под угрозой, C++29 в работе — итоги встречи ISO в Бузиосе",
+   "url": "https://habr.com/ru/companies/yandex/articles/1111398/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111398",
+   "timestamp": 1795762810.0
+  },
+  {
+   "id": 77,
+   "source": "habr",
+   "title": "Про варисторную защиту",
+   "url": "https://habr.com/ru/articles/1112822/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112822",
+   "timestamp": 1795750203.0
+  },
+  {
+   "id": 78,
+   "source": "habr",
+   "title": "«Зомби‑UI»: почему крупные бренды начали выпускать интерфейсы, которые стыдно показывать",
+   "url": "https://habr.com/ru/articles/1112820/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112820",
+   "timestamp": 1795715962.0
+  },
+  {
+   "id": 144,
+   "source": "github",
+   "title": "0x1A6C1A9Y/focus-clock — Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois",
+   "url": "https://github.com/0x1A6C1A9Y/focus-clock",
+   "timestamp": 1795701426.0
+  },
+  {
+   "id": 85,
+   "source": "habr",
+   "title": "Anthropic забанила в Claude главу Epic Games Тима Суини",
+   "url": "https://habr.com/ru/articles/1112660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112660",
+   "timestamp": 1795692436.0
+  },
+  {
+   "id": 63,
+   "source": "habr",
+   "title": "GigaChat 4: новые агентные навыки и первый миллион",
+   "url": "https://habr.com/ru/companies/sberbank/articles/1112118/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112118",
+   "timestamp": 1795687210.0
+  },
+  {
+   "id": 82,
+   "source": "habr",
+   "title": "Физика матрицы: куда пропадают две трети света в ЖК‑экранах и чем RGB MiniLED отличается от OLED",
+   "url": "https://habr.com/ru/companies/hisense_tv/articles/1112568/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112568",
+   "timestamp": 1795684899.0
+  },
+  {
+   "id": 86,
+   "source": "habr",
+   "title": "Гравировка алмазом по металлу на домашнем ЧПУ-станке 3018. Может ли станок что-то, кроме печатных плат? ;-)",
+   "url": "https://habr.com/ru/companies/ruvds/articles/1110936/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110936",
+   "timestamp": 1795683725.0
+  },
+  {
+   "id": 83,
+   "source": "habr",
+   "title": "Нужны ли дорогие Claude и GPT, когда есть Deepseek Flash",
+   "url": "https://habr.com/ru/companies/domclick/articles/1111484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111484",
+   "timestamp": 1795680132.0
+  },
+  {
+   "id": 79,
+   "source": "habr",
+   "title": "Одной буквы достаточно: зачем мы написали Arcane — движок Яндекс Документов",
+   "url": "https://habr.com/ru/companies/yandex/articles/1110476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110476",
+   "timestamp": 1795676520.0
+  },
+  {
+   "id": 66,
+   "source": "habr",
+   "title": "Первые 15 минут на новом VPS: закрываем сервер, пока его не нашли боты",
+   "url": "https://habr.com/ru/articles/1112454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112454",
+   "timestamp": 1795643656.0
+  }
+ ],
+ "stats": {
+  "posts": 151,
+  "trends": 5
+ }
+}
